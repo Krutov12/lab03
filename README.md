@@ -24,3 +24,13 @@ lab03
 nmap -sV --version-light -p 22,80,443,5000,5432,6379,7000,8888 localhost
 nmap -Pn -p 22,80,443,9929,31337 scanme.nmap.org
 ```
+
+## Обвязка
+
+В корне: `LICENSE` (MIT, 2026, Крутов Алексей), `NOTICE`, `SECURITY.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`.
+
+## Проверка
+
+```bash
+git check-ignore -v nmapres.txt
+```
